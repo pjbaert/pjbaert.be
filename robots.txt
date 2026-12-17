@@ -1,2 +1,5 @@
+# pjbaert.be: everything may be crawled, AI crawlers included.
 User-agent: *
 Allow: /
+
+Sitemap: https://www.pjbaert.be/sitemap-index.xml

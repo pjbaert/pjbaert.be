@@ -1,0 +1,7 @@
+Open-source parts of www.pjbaert.be
+
+Recursive (font) · SIL Open Font License 1.1 · Copyright 2019 The Recursive Project Authors
+  (github.com/arrowtype/recursive). Licence text: /fonts/OFL-recursive.txt
+Tabler Icons (icons: brand-linkedin, mail, phone, alert-circle) · MIT License · Copyright (c) 2020-2026 Paweł Kuna
+  (github.com/tabler/tabler-icons)
+CookieConsent v3 (vanilla-cookieconsent) · MIT License · Copyright (c) 2020-2026 Orest Bida
